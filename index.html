@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lesotho Sky Mountain Bike Race</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">
+            <img src="images/logo.jpg" alt="Lesotho Sky Race Logo" class="logo-img">
+            <span>Lesotho Sky Race</span>
+        </div>
+
+        <div class="nav-links">
+            <a href="index.html" class="active">Home</a>
+            <a href="about.html">About</a>
+            <a href="programme.html">Programme</a>
+            <a href="tickets.html">Tickets</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="slideshow">
+            <img src="images/bike1.jpg" class="slide active" alt="Cyclists riding in Lesotho mountains">
+            <img src="images/bike2.jpg" class="slide" alt="Mountain bike race trail">
+            <img src="images/bike3.jpg" class="slide" alt="Cyclists crossing scenic route">
+            <img src="images/bike4.jpg" class="slide" alt="Adventure cycling in Lesotho">
+        </div>
+
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+            <h1>Lesotho Sky Mountain Bike Race</h1>
+            <p>
+                Experience the ultimate mountain biking adventure across the breathtaking
+                highlands of Lesotho.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="tickets.html" class="btn primary-btn">
+                    <i class="fa-solid fa-ticket"></i> Register Now
+                </a>
+                <a href="programme.html" class="btn secondary-btn">
+                    <i class="fa-solid fa-calendar-days"></i> View Programme
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="container section-card fade-up">
+            <div class="section-title">
+                <i class="fa-solid fa-mountain-sun"></i>
+                <h2>Event Overview</h2>
+            </div>
+
+            <p>
+                The Lesotho Sky Mountain Bike Race is a premier sports tourism event that attracts
+                professional cyclists, adventure tourists, photographers, and spectators from
+                Lesotho and around the world. Riders travel through scenic mountain passes,
+                rugged terrain, and breathtaking landscapes while experiencing the culture,
+                beauty, and hospitality of the Mountain Kingdom.
+            </p>
+        </section>
+
+        <section class="container info-grid">
+            <div class="info-box fade-up">
+                <div class="info-icon">
+                    <i class="fa-solid fa-calendar"></i>
+                </div>
+                <h3>Event Date</h3>
+                <p>10–15 September 2026</p>
+            </div>
+
+            <div class="info-box fade-up">
+                <div class="info-icon">
+                    <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <h3>Location</h3>
+                <p>Malealea Lodge, Lesotho</p>
+            </div>
+
+            <div class="info-box fade-up">
+                <div class="info-icon">
+                    <i class="fa-solid fa-earth-africa"></i>
+                </div>
+                <h3>Visitors</h3>
+                <p>Local tourists, international cyclists, and adventure travellers</p>
+            </div>
+        </section>
+
+        <section class="container features-row">
+            <div class="feature-card fade-up">
+                <i class="fa-solid fa-person-biking"></i>
+                <h3>World-Class Cycling</h3>
+                <p>Ride across challenging trails and unforgettable mountain terrain.</p>
+            </div>
+
+            <div class="feature-card fade-up">
+                <i class="fa-solid fa-camera"></i>
+                <h3>Scenic Photography</h3>
+                <p>Capture beautiful landscapes, villages, and mountain views.</p>
+            </div>
+
+            <div class="feature-card fade-up">
+                <i class="fa-solid fa-people-group"></i>
+                <h3>Cultural Experience</h3>
+                <p>Discover Basotho hospitality, traditions, and local tourism experiences.</p>
+            </div>
+        </section>
+
+        <section class="container section-card fade-up">
+            <div class="section-title">
+                <i class="fa-solid fa-images"></i>
+                <h2>Race Gallery</h2>
+            </div>
+
+            <p class="gallery-intro">
+                Explore some of the exciting views, race moments, and unforgettable scenes that make
+                the Lesotho Sky Mountain Bike Race one of the most thrilling tourism and sports events
+                in the Mountain Kingdom.
+            </p>
+
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="images/gallery1.jpg" alt="Cyclists riding across mountain trail">
+                    <div class="gallery-overlay">
+                        <span>Mountain Trail Action</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="images/gallery2.jpg" alt="Scenic biking route in Lesotho">
+                    <div class="gallery-overlay">
+                        <span>Scenic Highlands Route</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="images/gallery3.jpg" alt="Lesotho cycling tourism experience">
+                    <div class="gallery-overlay">
+                        <span>Adventure Tourism Experience</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="images/gallery4.jpg" alt="Cyclists and local culture in Lesotho">
+                    <div class="gallery-overlay">
+                        <span>Culture and Competition</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Lesotho Sky Mountain Bike Race | Tourism Promotion</p>
+    </footer>
+
+    <script>
+        let slides = document.querySelectorAll(".slide");
+        let currentSlide = 0;
+
+        function showNextSlide() {
+            slides[currentSlide].classList.remove("active");
+            currentSlide = (currentSlide + 1) % slides.length;
+            slides[currentSlide].classList.add("active");
+        }
+
+        setInterval(showNextSlide, 3000);
+    </script>
+
+</body>
+</html>
